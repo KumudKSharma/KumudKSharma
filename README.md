@@ -24,11 +24,6 @@ I’m interested in roles such as **Full Stack Developer, Frontend Developer, or
 
 ---
 
-### 📈 Stats
-![Kumud's GitHub stats](https://github-readme-stats.vercel.app/api?username=KumudKSharma&show_icons=true&theme=radical)
-
----
-
 ### 📫 Contact
 - Email: kumudsharma123007@gmail.com  
 - LinkedIn: [linkedin.com/in/kumudksharma](https://www.linkedin.com/in/kumudksharma)
