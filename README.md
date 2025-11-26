@@ -20,7 +20,8 @@ I’m interested in roles such as **Full Stack Developer, Frontend Developer, or
 ---
 
 ### 🌱 Projects
-- [AI Resume Analyzer](https://github.com/KumudKSharma/ai-resume-analyzer) – AI-powered resume analysis tool    
+- [AI Resume Analyzer](https://github.com/KumudKSharma/ai-resume-analyzer) – AI-powered resume analysis tool
+- [Real Time Crime Detection System](https://github.com/KumudKSharma/Real-Time-Crime-Detection-System) - A AIML MODEL
 
 ---
 
